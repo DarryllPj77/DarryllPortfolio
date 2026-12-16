@@ -79,9 +79,9 @@ export const exhibits: GalleryProject[] = [
   ),
   exhibit(
     PM,
-    shot(PM, '01-manager-daily-attendance.jpg', 976, 1028,
-      'PreMatch Tracker manager feed for a demo team: the roster, an attendance calendar marked with passed and failed days, and five player submissions for the day with their scores and a pass or fail result.'),
-    { x: 0.5, y: 0.42 },
+    shot(PM, 'prematch-tracker-showcase.png', 1672, 941,
+      'PreMatch Tracker showcase with a red and cyan target-and-checkmark icon beside the project name on a dark background.'),
+    { x: 0.5, y: 0.5 },
     [
       shot(PM, '02-manager-player-performance.jpg', 976, 1174,
         'PreMatch Tracker submission inspector for one player: the day’s result marked attendance confirmed and passed, the targets it was checked against, and a score card for each deathmatch and range round.'),
