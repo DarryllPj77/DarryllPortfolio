@@ -119,11 +119,11 @@ export const projects: Project[] = [
       },
     ],
     hero: {
-      src: '/image/projects/prematch-tracker/01-manager-daily-attendance.jpg',
-      width: 976,
-      height: 1028,
-      caption: 'Manager feed with the day’s submissions and the attendance calendar',
-      alt: 'PreMatch Tracker manager feed for a demo team: the roster, an attendance calendar marked with passed and failed days, and five player submissions for the day with their scores and a pass or fail result.',
+      src: '/image/projects/prematch-tracker/prematch-tracker-showcase.png',
+      width: 1672,
+      height: 941,
+      caption: 'PreMatch Tracker',
+      alt: 'PreMatch Tracker showcase with a red and cyan target-and-checkmark icon beside the project name on a dark background.',
     },
   },
   {
