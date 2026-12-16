@@ -60,9 +60,9 @@ const QZ = 'quizer';
 export const exhibits: GalleryProject[] = [
   exhibit(
     AS,
-    shot(AS, 'student-monitoring.png', 1386, 813,
-      'Academic Sentinel Instructor Monitoring Console: participants on the left, a live log with idle and unauthorized-process violations in the middle, and a demonstration student’s details on the right showing 2 alerts and a Suspicious risk level.'),
-    { x: 0.58, y: 0.5 },
+    shot(AS, 'academic-sentinel-showcase.png', 1024, 559,
+      'Academic Sentinel logo showing an eye beneath a graduation cap above a student at a computer, with the tagline Precision Behavioral Tracking.'),
+    { x: 0.5, y: 0.5 },
     [
       shot(AS, 'live-monitoring.png', 1386, 813,
         'Academic Sentinel Instructor Monitoring Console with monitoring active: the participants list on the left and the Global Log Feed on the right, showing a session start and two violations.'),

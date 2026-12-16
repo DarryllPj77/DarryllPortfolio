@@ -1,4 +1,4 @@
-import { academicSentinelChapters, academicSentinelHero } from './academicSentinelScreenshots';
+import { academicSentinelChapters } from './academicSentinelScreenshots';
 import type { Project } from './types';
 
 /**
@@ -68,7 +68,13 @@ export const projects: Project[] = [
       'Teachers follow a live log feed and each student’s status, and approve or deny requests to finish.',
       'Violations add up to a penalty score and risk level, and past sessions are archived with per-student activity logs and PDF export.',
     ],
-    hero: academicSentinelHero,
+    hero: {
+      src: '/image/projects/academic-sentinel/academic-sentinel-showcase.png',
+      width: 1024,
+      height: 559,
+      caption: 'Academic Sentinel',
+      alt: 'Academic Sentinel logo showing an eye beneath a graduation cap above a student at a computer, with the tagline Precision Behavioral Tracking.',
+    },
     chapters: academicSentinelChapters,
   },
   {
