@@ -39,7 +39,7 @@ describe('gallery exhibits', () => {
   it('keeps Quizer in the Gallery only, out of the portfolio’s own project list', () => {
     expect(projects.map((p) => p.slug)).not.toContain('quizer');
     expect(getExhibit('quizer').project.name).toBe('Quizer');
-    expect(getExhibit('quizer').cover.src).toBe('/image/projects/quizer/quizer-progress-dashboard.png');
+    expect(getExhibit('quizer').cover.src).toBe('/image/projects/quizer/exam-review-suite-showcase.png');
     expect(getExhibit('quizer').screens).toHaveLength(6);
   });
 

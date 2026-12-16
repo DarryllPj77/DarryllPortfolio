@@ -173,11 +173,11 @@ export const projects: Project[] = [
       },
     ],
     hero: {
-      src: '/image/projects/spendsync/spendsync-monthly-analytics-viewport.jpg',
-      width: 1075,
-      height: 780,
-      caption: 'Monthly summary of income and expenses',
-      alt: 'SpendSync Monthly Summary with demo data: total income, total expenses and all-time net, above a bar chart comparing income and expenses for each month from June to November 2026.',
+      src: '/image/projects/spendsync/spendsync-cover.png',
+      width: 1672,
+      height: 941,
+      caption: 'SpendSync',
+      alt: 'SpendSync showcase with opposing arrows forming an S, teal waves and charts, and the tagline Personal & small-business finance.',
     },
   },
 ];

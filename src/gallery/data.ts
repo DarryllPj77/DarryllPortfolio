@@ -94,9 +94,9 @@ export const exhibits: GalleryProject[] = [
   ),
   exhibit(
     SS,
-    shot(SS, 'spendsync-monthly-analytics-viewport.jpg', 1075, 780,
-      'SpendSync Monthly Summary with demo data: total income, total expenses and all-time net, above a bar chart comparing income and expenses for each month from June to November 2026.'),
-    { x: 0.6, y: 0.5 },
+    shot(SS, 'spendsync-cover.png', 1672, 941,
+      'SpendSync showcase with opposing arrows forming an S, teal waves and charts, and the tagline Personal & small-business finance.'),
+    { x: 0.5, y: 0.5 },
     [
       shot(SS, 'spendsync-transaction-ledger.jpg', 1073, 778,
         'SpendSync transaction ledger with demo data: search and filters above a table of dated income and expenses, each with its category, payment method and running balance.'),
@@ -110,9 +110,9 @@ export const exhibits: GalleryProject[] = [
   // Captured with a fictional demo account and data.
   exhibit(
     QZ,
-    shot(QZ, 'quizer-progress-dashboard.png', 2880, 3248,
-      'Quizer progress page for a demo account: questions studied, questions needing attention, mastered and due-for-review totals, a list of study modes to continue, a 14-day activity chart, per-set numbers and practice test scores.'),
-    { x: 0.5, y: 0.22 },
+    shot(QZ, 'exam-review-suite-showcase.png', 1672, 941,
+      'Exam Review Suite showcase with a blue open-book and checkmark icon beside the title and the tagline Study, Practice, Master.'),
+    { x: 0.5, y: 0.5 },
     [
       shot(QZ, 'quizer-dashboard-study-modes.png', 2880, 1800,
         'Quizer dashboard with its study modes: smart review, learn, active recall, matching, code challenge, flashcards, practice test and mistake review, each with a short description and the active set’s progress.'),
