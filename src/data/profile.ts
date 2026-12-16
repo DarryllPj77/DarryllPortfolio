@@ -13,8 +13,7 @@ export const profile: Profile = {
   location: 'Antipolo, Rizal, Philippines',
   locationShort: 'Antipolo, PH',
   email: 'darryll.pajaganas.dev@gmail.com',
-  // Set to '/resume.pdf' once a resume without a phone number is placed in /public.
-  resumeUrl: null,
+  resumeUrl: '/Darryll_Pajaganas_Resume.pdf',
   intro:
     'I build desktop and web applications, mostly with C# and .NET. I like taking an idea from a rough concept to something that works: researching how the pieces should connect, building the interface, and testing until it holds up.',
   about: [
